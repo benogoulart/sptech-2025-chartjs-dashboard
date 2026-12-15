@@ -1,16 +1,56 @@
-# Dashboard com Chart.js
+<p align="center">
+  <strong>sptech-2025-chartjs-dashboard</strong>
+</p>
 
-Este repositório contém uma dashboard simples desenvolvida com **HTML** e **Chart.js**, exibindo gráficos de linha e barra com dados de temperatura e umidade.
+<p align="center">
+  <sub>Dashboard com Chart.js - temperatura e umidade (SPTech, 2025).</sub>
+</p>
 
-## Tecnologias utilizadas:
-- **HTML**
-- **Chart.js**
-- **CSS** (opcional)
+<p align="center">
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat&logo=chartdotjs&logoColor=white" alt="HTML/JavaScript (Chart.js)">
+  <img src="https://img.shields.io/badge/Ano-2025-1F6FEB?style=flat" alt="Ano: 2025">
+  <img src="https://img.shields.io/badge/Status-Ativo-2EA043?style=flat" alt="Status: Ativo">
+</p>
 
-## Como rodar:
-1. Clone este repositório.
-2. Abra o arquivo `index.html` no seu navegador.
+<p align="center">
+  <a href="#sobre">Sobre</a> •
+  <a href="#tecnologias">Tecnologias</a> •
+  <a href="#como-executar">Como executar</a> •
+  <a href="#estrutura">Estrutura</a> •
+  <a href="#contexto">Contexto</a>
+</p>
 
-## Visualização dos gráficos:
-- **Gráfico de Linhas**: Temperatura e umidade ao longo do dia.
-- **Gráfico de Barras**: Temperatura média e umidade média por mês.
+---
+
+## Sobre
+
+Dashboard com graficos de linha e barra usando Chart.js para exibir dados de temperatura e umidade.
+
+## Tecnologias
+
+| Tecnologia | Detalhe |
+|---|---|
+| HTML/JavaScript (Chart.js) | Linguagem/stack principal |
+| SPTech - SMART BOOTCAMP | Instituição / disciplina |
+| 2025 | Ano |
+
+## Como executar
+
+```bash
+Abra o arquivo HTML no navegador.
+```
+
+## Estrutura
+
+Pagina HTML com Chart.js para visualizacao de dados.
+
+## Contexto
+
+- **Instituição:** SPTech - SMART BOOTCAMP
+- **Ano:** 2025
+- **Tipo:** Projeto escolar / exercício
+- **Repositório original:** `SMART-BOOTCAMP-Chart.JS`
+
+## Licença
+
+Este repositório está sob a licença [MIT](LICENSE).
